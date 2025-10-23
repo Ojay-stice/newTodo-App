@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="style.css" rel="stylesheet" >
+    <title>Nav Bar</title>
+</head>
+<body class=" bg-[url('https://images.unsplash.com/photo-1510906594845-bc082582c8cc?q=80&w=2044&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] lg:bg-[url('https://images.unsplash.com/photo-1688409778321-6ab37ef589b6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-no-repeat bg-center bg-cover h-screen">
+ 
+    <!-- <div id="wrapper" class="w-full h-screen fixed top-0 right-0 opp">
+        <div class="max-w-[400px] text-center  bg-amber-50 h-[200px] my-[10%] mx-auto relative">
+            
+            <p class="block cursor-pointer  bg-red-600 w-4 absolute right-0">X</p>
+            <div class="flex flex-col items-center justify-center w-full h-[100px]">
+                <a href="">Click this link to see latest products</a>
+            </div>
+        </div>
+    </div> -->
+    
+ </div>
+    <header class="container mx-auto relative ">
+       <section class="flex justify-between px-6 py-3 border-b border-amber-50">
+             <div>
+            <h3 class="text-2xl font-semibold text-white">OjayStice</h3>
+        </div>
+
+        <nav class="hidden lg:flex "> 
+            <ul class="flex gap-4 justify-center items-center">
+                <li class="text-white px-6 py-2 text-center hover:backdrop-filter-2xl hover:bg-white/20 hover:text-white/55 cursor-pointer">Home</li>
+                <li class="text-white px-6 py-2 text-center hover:backdrop-filter-2xl hover:bg-white/20 hover:text-white/55 cursor-pointer">About</li>
+                <li class="text-white px-6 py-2 text-center hover:backdrop-filter-2xl hover:bg-white/20 hover:text-white/55 cursor-pointer">Services</li>
+                <li class="text-white px-6 py-2 text-center hover:backdrop-filter-2xl hover:bg-white/20 hover:text-white/55 cursor-pointer">Portfolio</li>
+            </ul>
+        </nav>
+
+        <div class="flex gap-3 items-center">
+            <div class="hidden lg:flex gap-2 items-center">
+                <p class="text-white"><a href="/signup.html">SignUp</a></p>
+                <i class="fa-solid fa-user-plus text-white"></i>
+            </div>
+
+            <div class="hidden lg:flex gap-2 items-center">
+                <p class="text-white">Login</p>
+               <i class="fa-solid fa-arrow-right-to-bracket text-white"></i>
+            </div>
+
+            <div class="flex">
+                <button id="burgerMenu" class="lg:hidden text-white cursor-pointer transition-all duration-1000 ease-in-out" > <i class="fa-solid text-3xl fa-bars"></i></button>
+                <button id="xmark" class="hidden text-white transition-all duration-1000 ease-in-out"><i class="fa-solid text-3xl fa-xmark"></i></button>
+            </div>
+        </div>
+       </section>
+
+       <!-- Mobile section -->
+       <section id="mobileNav" class="w-full flex justify-center transition-all duration-1000 ease-in-out absolute p-3  left-[-100%] lg:hidden border backdrop-filter-2xl bg-white/10 ">
+            <div class="flex flex-col gap-6 items-center">
+                <nav class=""> 
+                    <ul class="flex flex-col">
+                        <li class="border text-center bg-black text-white w-[360px] px-4 py-4">Home</li>
+                        <li class="border text-center bg-black text-white w-[360px] px-4 py-4">About</li>
+                        <li class="border text-center bg-black text-white w-[360px] px-4 py-4">Services</li>
+                        <li class="border text-center bg-black text-white w-[360px] px-4 py-4">Portfolio</li>
+                    </ul>
+                </nav>
+                <div class="flex items-center gap-2">
+                <p class="text-white"><a href="/signup.html">SignUp</a></p>
+                <i class="fa-solid fa-user-plus text-white"></i>
+                </div>
+
+                <div class="flex items-center gap-2">
+                <p class="text-white">Login</p>
+               <i class="fa-solid fa-arrow-right-to-bracket text-white"></i>
+            </div>
+            </div>
+       </section>
+    </header>
+    <!-- Start of the main section -->
+    <main>
+        <!-- search section -->
+         <form id="" action="" class="search flex justify-center my-3">
+           <div class="max-w-[400px] p-3 w-full flex gap-3 items-center border border-amber-300">
+             <input type="search" name="search"  id="search" class="w-full border text-white border-amber-100 p-2">
+            <i class="fa-solid fa-magnifying-glass 3xl text-white "></i>
+           </div>
+         </form>
+         <!-- todo List section -->
+         <section id="todoSection" class="flex flex-col">
+            
+         </section>
+
+        <!-- form section -->
+        <section class="">
+            <form  id="todo" action="">
+                <div class="border backdrop-filter-2xl bg-white/10 border-amber-50 w-full lg:w-[600px] p-2 container mx-auto mt-12 ">
+                    <h1 class="text-3xl py-3 text-white font-medium">What do you want to accomplish today</h1>
+                    <input class="border text-white outline-none border-amber-50 w-full py-3 px-2" type="text" name="todo" placeholder="Enter Text Here">
+                </div>
+                <button id="btnAdd" class="text-white text-2xl px-4 py-2 block mt-4 border container mx-auto w-[200px]" type="submit">Add+</button>
+            </form>
+        </section>
+
+       
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

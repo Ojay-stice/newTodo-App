@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* h3{
+    color:red
+} */
+
+/* .mask-container{
+    width: 100;
+} */
+
+.opp{
+    background-color: rgba(255, 255, 255, 0.5);
+}
